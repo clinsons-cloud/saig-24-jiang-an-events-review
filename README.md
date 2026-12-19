@@ -15,3 +15,7 @@
 - qwen3.8-flash 用于按选定的听众、主题和场地生成带队开场卡。获得赛事接口许可后，在本机从 .env.example 建立 .env。
 - 内置海报插画有 AI 生成标识。工具运行时使用随包插画，无需调用图片生成服务。
 - 2.0 的应用源码与正式包所带版本逐文件核对。
+
+## 比赛版本
+
+2.0 正式包的应用源码入口。 [对应 Git 提交](https://github.com/clinsons-cloud/saig-24-jiang-an-events/commit/048ebe6558dd6322bbea3ba7495d5fec0927f51f)
