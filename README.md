@@ -2,6 +2,8 @@
 
 文化活动策划和报名助手，内置黎黄陂路老街漫步的虚构活动样例。
 
+此仓库用于公开评审。可直接试用策划、海报、虚构报名及提醒。在线模型需要赛事授权配置。
+
 ## 启动
 
 使用 Python 3 运行本机服务，再打开 <http://127.0.0.1:8724/>。也可直接在浏览器打开仓库里的「江岸行笺.html」，操作活动策划、样例报名和页面提醒。
@@ -18,4 +20,4 @@
 
 ## 比赛版本
 
-2.0 正式包的应用源码入口。 [对应 Git 提交](https://github.com/clinsons-cloud/saig-24-jiang-an-events/commit/048ebe6558dd6322bbea3ba7495d5fec0927f51f)
+2.0 正式包的应用源码入口。 [对应 Git 提交](https://github.com/clinsons-cloud/saig-24-jiang-an-events-review/commit/048ebe6558dd6322bbea3ba7495d5fec0927f51f)
